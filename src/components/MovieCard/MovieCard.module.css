@@ -1,0 +1,95 @@
+.movieCard {
+    flex: 0 0 auto;
+    width: 200px;
+    background: transparent;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.movieCard:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.moviePoster {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.movieInfo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.9) 70%);
+    padding: 2rem 1rem 1rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.movieCard:hover .movieInfo {
+    transform: translateY(0);
+}
+
+.movieTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+.movieMetadata {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.matchPercentage {
+    color: #00d564;
+    font-weight: 600;
+}
+
+.movieRating {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.15rem 0.4rem;
+    border-radius: 2px;
+    font-size: 0.7rem;
+}
+
+.movieDuration {
+    color: #b0b0b0;
+}
+
+.movieGenres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.genreTag {
+    background: rgba(0, 123, 255, 0.8);
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.movieOverview {
+    font-size: 0.8rem;
+    color: #d0d0d0;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

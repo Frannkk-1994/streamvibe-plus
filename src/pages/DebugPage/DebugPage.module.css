@@ -1,0 +1,22 @@
+.contentSections {
+    padding: 2rem 3rem;
+    max-width: 1920px;
+    margin: 0 auto;
+    margin-top: 6rem;
+}
+
+.debugInfo {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.debugInfo p {
+    margin-bottom: 1rem;
+    color: #ccc;
+}
+
+.debugInfo strong {
+    color: #007bff;
+}
