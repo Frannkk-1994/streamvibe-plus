@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://frannkk-1994.github.io/streamvibe-plus",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
